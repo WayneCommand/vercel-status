@@ -1,5 +1,5 @@
 {
-  "name": "dbos-vercel-integration",
+  "name": "vercel-status",
   "version": "0.5.0",
   "private": true,
   "type": "module",
@@ -10,12 +10,10 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@dbos-inc/dbos-sdk": "^4.5.13",
-    "@dbos-inc/otel": "^4.5.13",
-    "@vercel/functions": "^3.3.4",
     "next": "^16.0.10",
     "react": "^19.2.3",
-    "react-dom": "^19.2.3"
+    "react-dom": "^19.2.3",
+    "redis": "^4.7.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

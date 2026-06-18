@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Vercel + DBOS',
+  title: 'Vercel Status',
   description: 'Run durable workflows from your Vercel app',
 };
 
